@@ -15,5 +15,8 @@
     "express": "^5.3.0",
     "mongoose": "^9.13.6",
     "nodemon": "^3.1.14"
+  },
+  "devDependencies": {
+    "ndb": "^1.1.5"
   }
 }
