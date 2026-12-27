@@ -1,0 +1,19 @@
+{
+  "name": "reporting_issues",
+  "version": "1.0.0",
+  "description": "reporting and esclating issues in a working env",
+  "license": "ISC",
+  "author": "Avinash",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6",
+    "nodemon": "^3.1.14"
+  }
+}
